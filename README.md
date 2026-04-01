@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Nitin Nagar 👋
 
-<!--
-**nikk-nagar/nikk-nagar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Linux Administrator & DevOps Engineer from Jaipur, India
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- 🐧 Linux / RHEL Administration
+- 💻 Bash Scripting
+- 🐳 Docker
+- 🔧 Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- RHCSA Certification
+- Ansible & CI/CD Pipelines
+
+## 📂 Featured Projects
+- 🔗 [System Health Monitor](#)
+- 🔗 [Auto Backup Script](#)
+- 🔗 [Linux User Management](#)
+
+## 📫 Connect With Me
+- Email: nitinnagart@gmail.com
